@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Lịch làm việc (Bản thử nghiệm)</title>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Lịch làm việc</title>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0f172a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="icon-192.png"><script src="config.js"></script>
 <style>
 :root{--ink:#0f172a;--mut:#64748b;--line:#e2e8f0;--bg:#f1f5f9;--blue:#2563eb}
@@ -38,10 +38,11 @@ input{font:inherit;padding:11px 12px;border:1px solid #cbd5e1;border-radius:12px
 .row{display:flex;align-items:center;gap:10px;padding:12px 4px;border-bottom:1px solid var(--line);width:100%;text-align:left;font-size:15px}.row small{color:var(--mut);display:block}
 .li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}.li.new{background:#fffbeb}.li small{color:var(--mut)}
 </style></head><body><div class="app">
-<div class="top"><div><b id="who">Lịch làm việc (Phiên bản thử nghiệm)</b><small id="sub"></small></div><div class="sp"></div><button class="ic" id="gear" aria-label="Cài đặt">⚙</button></div>
+<div class="top"><div><b id="who">Lịch làm việc</b><small id="sub"></small></div><div class="sp"></div><button class="ic" id="gear" aria-label="Cài đặt">⚙</button></div>
 <div id="banner"></div>
 <div class="nav"><button class="arrow" id="prev" aria-label="Tháng trước">‹</button><button id="monthBtn">Tháng</button><button class="arrow" id="next" aria-label="Tháng sau">›</button><button id="today">Hôm nay</button></div>
 <div id="welcome" class="card" style="display:none"><h2>Xem lịch làm việc của bạn</h2><p>Nhập mã nhân viên (hoặc mã chấm công) và 4 số cuối CCCD. Lịch sẽ hiện dạng tháng và bạn nhận được thông báo khi lịch thay đổi.</p><input id="meCode" placeholder="Mã nhân viên" autocomplete="off"><input id="meLast4" placeholder="4 số cuối CCCD" inputmode="numeric" maxlength="4" autocomplete="off"><div class="err" id="meErr"></div><button class="btn" id="meGo">Xem lịch của tôi</button><button class="btn alt" id="otherBtn">Xem lịch người khác (tìm theo tên/mã)</button></div>
 <div id="calSec" style="display:none"><div id="dow"><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span></div><div id="calWrap"><div id="grid"></div></div><div id="status"></div><div id="chips"></div><div id="detail"></div></div>
 </div><div id="sheet" class="sheet hidden"><div class="in" id="sheetBody"></div></div>
-<script>const API='https://script.google.com/macros/s/AKfycbzn4ymnmgcmSqrFS3wX0pmYmclCA31G4QCVw290QnrbHJfN0K71xvUOtsPskHLmxP9R/exec';</script><script src="llv-cal.js"></script></body></html>
+<script>const API='https://script.google.com/macros/s/AKfycbzn4ymnmgcmSqrFS3wX0pmYmclCA31G4QCVw290QnrbHJfN0K71xvUOtsPskHLmxP9R/exec';</script><script src="llv-progress.js?v=4"></script>
+<script src="llv-cal.js?v=4"></script></body></html>
