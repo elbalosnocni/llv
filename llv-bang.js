@@ -1,5 +1,5 @@
 const API='https://script.google.com/macros/s/AKfycbzn4ymnmgcmSqrFS3wX0pmYmclCA31G4QCVw290QnrbHJfN0K71xvUOtsPskHLmxP9R/exec';
-const COMPANY = (window.LLV_CONFIG || {}).companyName || 'TÊN CÔNG TY'; // sửa tên công ty tại đây
+const COMPANY = (window.LLV_CONFIG || {}).companyName || 'CÔNG TY CP LIWAYWAY VIỆT NAM'; // sửa tên công ty tại đây
 const scopeText = () => [$('pb').value && 'phòng ban ' + $('pb').value, $('dept').value && 'bộ phận ' + $('dept').value].filter(Boolean).join(' - ') || 'tất cả bộ phận';
 const docName = m => `Lịch làm việc ${scopeText()} - tháng ${m}`;
 const $ = id => document.getElementById(id), pad = n => String(n).padStart(2, '0');
